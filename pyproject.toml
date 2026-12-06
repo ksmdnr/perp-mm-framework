@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perp-mm-framework"
+version = "0.1.0"
+description = "Testnet-first market-making framework for Binance-FAPI-compatible perpetuals APIs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ksmdnr" }]
+keywords = ["market-making", "perpetuals", "trading", "testnet"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.scripts]
+perp-mm = "perpmm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
