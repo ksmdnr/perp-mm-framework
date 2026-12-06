@@ -54,7 +54,7 @@ third-party dependencies to install, audit, or keep patched.
 Paper mode needs no account, no keys, and no network:
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/ksmdnr/perp-mm-framework.git
 cd perp-mm-framework
 PYTHONPATH=src python3 -m perpmm.cli paper --steps 500 --seed 42
 ```
